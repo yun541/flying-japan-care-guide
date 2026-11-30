@@ -3,25 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="일본에서 진료받기 전, 진료 방식과 준비물, 수령과 보관 시 확인할 사항을 안내합니다." data-ja-content="日本で診療を受ける前に、診療方法や準備、受取・保管の確認事項をご案内します。">
+  <meta name="description" content="일본에서 마운자로 진료를 알아볼 때 필요한 처방 기준, 예상 요금, 수령 조건과 예약을 한 페이지에서 확인하세요." data-ja-content="日本でマンジャロの診療を検討する際に、処方の基本、参考料金、受取条件、予約の流れをまとめています。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR" data-ja-content="ja_JP">
-  <meta property="og:title" content="FLYING JAPAN | 일본 진료 이용 안내" data-ja-content="FLYING JAPAN | 日本での診療案内">
-  <meta property="og:description" content="일본의 웹진료·방문진료 절차, 진료 전 준비물, 수령 방법을 한국어와 일본어로 확인하세요." data-ja-content="日本で診療を受ける前の確認事項を韓国語と日本語でご案内します。">
-  <meta property="og:site_name" content="FLYING JAPAN">
-  <meta property="og:image" content="https://yun541.github.io/flying-japan-care-guide/assets/share-card.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="FLYING JAPAN 일본 진료 이용 안내">
-  <meta name="twitter:card" content="summary_large_image">
-  <title data-ja="FLYING JAPAN | 日本での診療案内">FLYING JAPAN | 일본 진료 이용 안내</title>
-  <meta property="og:url" content="https://yun541.github.io/flying-japan-care-guide/">
-  <link rel="canonical" href="https://yun541.github.io/flying-japan-care-guide/">
+  <meta property="og:title" content="FLYING JAPAN | 일본 마운자로 처방 안내" data-ja-content="FLYING JAPAN | 日本でのマンジャロ処方ガイド">
+  <meta property="og:description" content="일본 마운자로 진료, 예상 요금, 수령 조건과 예약을 한 페이지에서 확인하세요." data-ja-content="日本でのマンジャロの診療、参考料金、受取条件と予約の流れをまとめています。">
+  <title data-ja="FLYING JAPAN | 日本でのマンジャロ処方ガイド">FLYING JAPAN | 일본 마운자로 처방 안내</title>
   <link rel="icon" href="assets/flying-symbol.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
-  <script src="guide.js" defer></script>
+  <script src="booking.js" defer></script>
 </head>
 <body id="top">
   <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -36,18 +28,23 @@
     <symbol id="icon-thermometer" viewBox="0 0 24 24"><path d="M9 14.2V5a3 3 0 1 1 6 0v9.2a5 5 0 1 1-6 0zm3-5.2v7"/><circle cx="12" cy="18" r="1"/></symbol>
     <symbol id="icon-alert" viewBox="0 0 24 24"><path d="M10.3 4.9a2 2 0 0 1 3.4 0l7.4 12.5a2 2 0 0 1-1.7 3H4.6a2 2 0 0 1-1.7-3L10.3 5zM12 9v4m0 3h.01"/></symbol>
     <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-    <symbol id="icon-share" viewBox="0 0 24 24"><path d="M12 15V3m-4 4 4-4 4 4M7 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-2"/></symbol>
+    <symbol id="icon-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18m-14 5h4"/></symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24"><path d="M20 11a7.5 7.5 0 0 1-7.5 7.5H11l-4 2v-3A7.5 7.5 0 1 1 20 11Z"/><path d="M9 11h.01m3 0h.01m3 0h.01"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 5V4H6a2 2 0 0 0-2 2v10h1"/></symbol>
   </svg>
   <a class="skip-link" href="#main" data-ja="本文に移動">본문으로 건너뛰기</a>
   <header class="site-header">
     <div class="frame header-inner">
       <a class="brand" href="#top" aria-label="FLYING JAPAN 안내 처음으로" data-ja-label="FLYING JAPAN トップへ">
-        <img src="assets/flying-japan.svg" alt="FLYING JAPAN" width="153" height="28">
+        <img src="assets/flying-japan-blue.svg" alt="FLYING JAPAN" width="153" height="24">
       </a>
       <nav aria-label="페이지 내 메뉴" data-ja-label="ページ内メニュー">
+        <a href="#pricing" data-ja="料金">요금</a>
         <a href="#steps" data-ja="診療の流れ">진료 절차</a>
         <a href="#pickup" data-ja="受取方法">수령 방법</a>
-        <a href="#cautions" data-ja="注意事項">유의사항</a>
+        <a class="booking-nav-link" href="#booking" data-ja="予約">예약</a>
         <a href="#faq">FAQ</a>
       </nav>
       <div class="language-switch" role="group" aria-label="언어 선택" data-ja-label="言語の選択">
@@ -61,35 +58,153 @@
     <section class="hero" aria-labelledby="intro-title">
       <div class="frame hero-inner">
         <div class="hero-copy">
-          <h1 id="intro-title" data-ja="日本での診療案内">일본 진료 이용 안내</h1>
-          <p class="hero-description" data-ja="診療方法と準備するもの、診療後の受取方法を確認できます。">진료 방식과 준비물, 진료 후 수령 방법을 확인하세요.</p>
+          <h1 id="intro-title"><span data-ja="日本でのマンジャロ">일본 마운자로</span> <span data-ja="処方ガイド">처방 안내</span></h1>
           <ul class="hero-points" role="list">
-            <li><span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-video"/></svg></span><span data-ja="オンライン・対面診療">웹진료·방문진료</span></li>
-            <li><span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-receipt"/></svg></span><span data-ja="診療前の準備">진료 전 준비</span></li>
-            <li><span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-box"/></svg></span><span data-ja="受取方法と保管">수령 방법과 보관</span></li>
+            <li><span class="icon-tile"><img src="assets/flying-symbol.svg" alt="" width="24" height="17"></span><span data-ja="FLYING JAPANの正式提携医療機関">플라잉재팬 공식 제휴 의료기관</span></li>
+            <li><span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-video"/></svg></span><span data-ja="スマホでビデオ診療">휴대폰 화상 진료</span></li>
+            <li><span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-receipt"/></svg></span><span data-ja="事前に料金を試算">예상 요금 확인</span></li>
+            <li><span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-box"/></svg></span><span data-ja="ホテル・営業所で受取">호텔·영업소 수령</span></li>
           </ul>
           <div class="hero-actions">
-            <a class="primary-link" href="#steps" data-ja="診療の流れを見る">진료 절차 보기</a>
-            <button class="share-button" id="share-button" type="button" hidden>
-              <svg class="ui-icon" aria-hidden="true"><use href="#icon-share"/></svg>
-              <span data-ja="共有する">공유하기</span>
+            <a class="primary-link" href="#booking" data-ja="予約する">예약하기</a>
+            <button type="button" class="line-pending" disabled>
+              <img class="line-brand" src="assets/line-brand-icon.png" alt="" width="40" height="40">
+              <span data-ja="LINE受付">LINE 접수</span>
+              <span class="line-status" data-ja="準備中">준비 중</span>
             </button>
-          </div>
-          <div class="share-feedback" role="status">
-            <p id="share-copied" data-ja="リンクをコピーしました。" hidden>링크를 복사했습니다.</p>
-          </div>
-          <div class="share-manual" id="share-manual" hidden>
-            <label for="share-url" data-ja="共有するリンク">공유할 링크</label>
-            <input id="share-url" type="text" readonly>
           </div>
         </div>
         <img class="hero-art" src="assets/travel-planning.webp" width="1050" height="700" alt="여행자가 작은 테이블에 일정을 펼쳐 놓고 안내서를 읽는 모습" data-ja-alt="テーブルに予定を広げ、案内書を読む旅行者" decoding="async">
       </div>
     </section>
 
+    <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="frame section-space">
+        <div class="table-heading">
+          <h2 id="pricing-title" data-ja="用量・期間別の月額参考料金">용량·기간별 월 참고 요금</h2>
+          <p id="pricing-unit" data-ja="円・税込・1か月分の料金">엔 · 세금 포함 · 1개월분 기준</p>
+        </div>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="pricing-title">
+          <table class="data-table monthly-table" aria-labelledby="pricing-title" aria-describedby="pricing-unit">
+            <colgroup><col class="dose-column"><col span="3"></colgroup>
+            <thead>
+              <tr>
+                <th scope="col" data-ja="用量">용량</th>
+                <th class="amount" scope="col" data-ja="1か月">1개월</th>
+                <th class="amount" scope="col" data-ja="2〜5か月">2–5개월</th>
+                <th class="amount" scope="col" data-ja="6か月以上">6개월 이상</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">2.5 mg</th>
+                <td class="amount">¥9,970</td>
+                <td class="amount">¥8,970</td>
+                <td class="amount">¥7,270</td>
+              </tr>
+              <tr>
+                <th scope="row">5 mg</th>
+                <td class="amount">¥15,970</td>
+                <td class="amount">¥14,970</td>
+                <td class="amount">¥13,180</td>
+              </tr>
+              <tr>
+                <th scope="row">7.5 mg</th>
+                <td class="amount">¥23,970</td>
+                <td class="amount">¥22,970</td>
+                <td class="amount">¥20,310</td>
+              </tr>
+              <tr>
+                <th scope="row">10 mg</th>
+                <td class="amount">¥29,490</td>
+                <td class="amount">¥28,490</td>
+                <td class="amount">¥26,370</td>
+              </tr>
+              <tr>
+                <th scope="row">12.5 mg</th>
+                <td class="amount">¥34,990</td>
+                <td class="amount">¥33,990</td>
+                <td class="amount">¥32,990</td>
+              </tr>
+              <tr>
+                <th scope="row">15 mg</th>
+                <td class="amount">¥43,990</td>
+                <td class="amount">¥42,990</td>
+                <td class="amount">¥40,630</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="estimate" id="estimate" aria-labelledby="estimate-title">
+          <h3 id="estimate-title" data-ja="料金シミュレーション">요금 계산기</h3>
+          <div class="estimate-grid">
+            <div class="estimate-inputs">
+              <div id="estimate-rows"></div>
+              <button type="button" id="estimate-add" class="estimate-action"><svg class="ui-icon" aria-hidden="true"><use href="#icon-plus"/></svg><span data-ja="用量を追加">용량 추가</span></button>
+            </div>
+            <div class="estimate-total">
+              <dl>
+                <div class="estimate-grand"><dt data-ja="参考合計（税込）">참고 합계 (세금 포함)</dt><dd id="estimate-grand" aria-live="polite">—</dd></div>
+                <div id="estimate-shipping-row" hidden><dt data-ja="追加送料">배송 추가비</dt><dd id="estimate-shipping">—</dd></div>
+                <div id="estimate-document-row" hidden><dt data-ja="診断書">진단서</dt><dd id="estimate-document">—</dd></div>
+              </dl>
+              <button type="button" id="estimate-copy" class="estimate-action"><svg class="ui-icon" aria-hidden="true"><use href="#icon-copy"/></svg><span data-ja="試算金額をコピー">견적 복사</span></button>
+              <span class="estimate-copy-status" id="estimate-copy-status" role="status"></span>
+            </div>
+          </div>
+          <template id="estimate-row-template">
+            <div class="estimate-row">
+              <label>
+                <span class="estimate-field-label" data-ja="用量">용량</span>
+                <span class="estimate-select">
+                  <select class="estimate-dose"></select>
+                  <svg class="ui-icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+                </span>
+              </label>
+              <label>
+                <span class="estimate-field-label" data-ja="数量（か月分）">수량 (개월분)</span>
+                <span class="estimate-select">
+                  <select class="estimate-quantity"></select>
+                  <svg class="ui-icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+                </span>
+              </label>
+              <div class="estimate-line">
+                <span class="estimate-field-label" data-ja="小計">소계</span>
+                <output class="estimate-line-price"></output>
+              </div>
+              <button type="button" class="estimate-remove" aria-label="용량 행 삭제" data-ja-label="用量の行を削除" hidden><svg class="ui-icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+            </div>
+          </template>
+        </div>
+        <details class="extra-costs" id="extra-title">
+          <summary><span><svg class="ui-icon" aria-hidden="true"><use href="#icon-receipt"/></svg><strong data-ja="追加費用・計算方法">추가 비용과 계산 기준</strong></span><svg class="ui-icon disclosure-icon" aria-hidden="true"><use href="#icon-chevron"/></svg></summary>
+          <p class="estimate-note fee-intro" data-ja="選んだ項目は参考合計に加算されます。">선택한 항목은 참고 합계에 반영됩니다.</p>
+          <dl class="compact-fees">
+            <div>
+              <dt><label><input id="estimate-region" type="checkbox"><span><span data-ja="一部地域の追加送料">일부 지역 배송 추가비</span><small data-ja="北海道・沖縄・対馬">홋카이도·오키나와·쓰시마(대마도)</small></span></label></dt>
+              <dd>+¥1,500</dd>
+            </div>
+            <div>
+              <dt><label><input id="estimate-certificate" type="checkbox"><span><span data-ja="通関用診断書">통관용 진단서</span><small data-ja="発行を希望する場合">발급을 원하는 경우</small></span></label></dt>
+              <dd>+¥3,300</dd>
+            </div>
+            <div>
+              <dt><span data-ja="関西空港の受取手数料">간사이공항 수령 수수료</span><small data-ja="空港の営業所で現地払い・参考合計の対象外">공항 영업소에서 현장 납부 · 참고 합계에서 제외</small></dt>
+              <dd>¥660</dd>
+            </div>
+          </dl>
+          <div class="estimate-help">
+            <h4 data-ja="計算方法">계산 기준</h4>
+            <p id="estimate-tier" class="estimate-note"></p>
+            <p class="estimate-note" data-ja="数量1は1か月分です。合計の月数で単価が決まり、最大12か月分まで試算できます。料金は参考額です。">수량 1은 1개월분입니다. 합계 개월 수로 단가가 정해지고 최대 12개월분까지 계산할 수 있습니다. 표시 금액은 참고용입니다.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
     <section class="steps" id="steps" aria-labelledby="steps-title">
       <div class="frame section-space">
-        <h2 id="steps-title" data-ja="診療前から受取まで">진료 준비부터 수령까지</h2>
+        <h2 id="steps-title" data-ja="予約から受取まで">예약부터 수령까지</h2>
         <nav class="route-switch" aria-label="진료 방식 선택" data-ja-label="診療方法を選択">
           <a href="#guide-online" data-route-choice="online" aria-current="true"><svg class="ui-icon" aria-hidden="true"><use href="#icon-video"/></svg><span data-ja="オンライン診療">웹진료</span></a>
           <a href="#guide-visit" data-route-choice="visit"><svg class="ui-icon" aria-hidden="true"><use href="#icon-hospital"/></svg><span data-ja="対面診療">방문진료</span></a>
@@ -98,7 +213,7 @@
           <ul class="flow-cards" role="list">
               <li class="flow-card">
                 <img src="assets/step-phone.webp" alt="" loading="lazy" decoding="async">
-                <div><h3 data-ja="診療日時の確認">진료 일정 확인</h3><p data-ja="医療機関にオンライン診療の可否、対応言語、希望日時を確認します。">의료기관에 웹진료 가능 여부, 지원 언어와 희망 일정을 확인하세요.</p></div>
+                <div><h3 data-ja="スマホで予約">휴대폰으로 예약</h3><p data-ja="スマホでオンライン診療を選び、希望日時を選択します。">휴대폰에서 웹진료를 선택하고 희망 날짜와 시간을 고르세요.</p></div>
               </li>
               <li class="flow-card">
                 <img src="assets/step-online.webp" alt="" loading="lazy" decoding="async">
@@ -106,7 +221,7 @@
               </li>
               <li class="flow-card">
                 <img src="assets/step-parcel.webp" alt="" loading="lazy" decoding="async">
-                <div><h3 data-ja="受取方法の確認">수령 방법 확인</h3><p data-ja="処方が決まったら、受取方法と保管条件を医療機関に確認します。">처방이 결정되면 수령 방법과 보관 조건을 의료기관에 확인하세요.</p></div>
+                <div><h3 data-ja="冷蔵便で受け取る">냉장 배송으로 수령</h3><p data-ja="処方が決まったら、冷蔵便を受け取るホテルや営業所を選びます。">처방이 결정되면 냉장 택배를 받을 호텔이나 영업소를 선택하세요.</p></div>
               </li>
           </ul>
           <div class="guide-shortcuts">
@@ -117,7 +232,7 @@
           <ul class="flow-cards" role="list">
               <li class="flow-card">
                 <img src="assets/step-phone.webp" alt="" loading="lazy" decoding="async">
-                <div><h3 data-ja="診療日時の確認">진료 일정 확인</h3><p data-ja="医療機関に来院日時、所在地、持ち物を確認します。">의료기관에 방문 일정과 위치, 준비물을 확인하세요.</p></div>
+                <div><h3 data-ja="スマホで予約">휴대폰으로 예약</h3><p data-ja="希望する来院日時を選択してください。">희망 방문 날짜와 시간을 선택하세요.</p></div>
               </li>
               <li class="flow-card">
                 <img src="assets/step-consult.webp" alt="" loading="lazy" decoding="async">
@@ -125,7 +240,7 @@
               </li>
               <li class="flow-card">
                 <img src="assets/step-receive.webp" alt="" loading="lazy" decoding="async">
-                <div><h3 data-ja="現地受取">현장 수령</h3><p data-ja="受け取れる場所と時間は、診察時の案内を確認します。">수령할 수 있는 장소와 시간은 진료 시 받은 안내를 확인하세요.</p></div>
+                <div><h3 data-ja="現地受取">현장 수령</h3><p data-ja="現地受取は現在休止中です。">현장 수령은 현재 중단되어 있습니다.</p></div>
               </li>
           </ul>
           <div class="guide-shortcuts">
@@ -142,22 +257,24 @@
           <article id="pickup-hotel">
             <span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-hotel"/></svg></span>
             <div>
-              <h3 data-ja="宿泊先で受け取る">숙소 수령</h3>
-              <p data-ja="配送を利用できる場合は、宿泊先に荷物の受取と保管が可能か確認してください。">배송이 가능한 경우, 숙소에서 택배를 대신 받고 보관해 줄 수 있는지 확인하세요.</p>
+              <h3 data-ja="ホテルで受け取る">호텔에서 받기</h3>
+              <p data-ja="宿泊先に冷蔵便の受取と保管ができるか確認してください。">숙소에서 냉장 택배를 받아 보관해 줄 수 있는지 확인하세요.</p>
             </div>
           </article>
           <article id="pickup-office">
             <span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-store"/></svg></span>
             <div>
-              <h3 data-ja="配送業者の窓口で受け取る">배송 영업소 수령</h3>
-              <p data-ja="利用できる窓口、保管期限、受取に必要な書類を配送業者に確認してください。">이용 가능한 지점, 보관 기한과 수령에 필요한 서류를 배송사에 확인하세요.</p>
+              <h3 data-ja="ヤマト運輸の営業所で受け取る">야마토 영업소에서 받기</h3>
+              <p data-ja="冷蔵便対応の営業所で、パスポートと送り状番号を提示します。">냉장 택배를 취급하는 영업소에서 여권과 운송장 번호를 제시하세요.</p>
+              <a class="pickup-option" id="pickup-airport" href="#extra-title"><svg class="ui-icon" aria-hidden="true"><use href="#icon-plane"/></svg><span data-ja="関西空港の受取手数料を見る">간사이공항 수령 수수료 보기</span></a>
             </div>
           </article>
           <article id="pickup-onsite">
             <span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-hospital"/></svg></span>
             <div>
-              <h3 data-ja="医療機関で受け取る">의료기관 현장 수령</h3>
-              <p data-ja="診療先の案内で、現地受取の可否と受取場所をご確認ください。">현장 수령 가능 여부와 수령 장소는 진료받는 의료기관에서 확인하세요.</p>
+              <h3 data-ja="医療機関で受け取る">의료기관에서 받기</h3>
+              <p data-ja="対面診療後、医療機関で直接受け取る方法です。">방문 진료 후 의료기관에서 직접 받는 방식입니다.</p>
+              <p class="pickup-paused" data-ja="現在休止中">현재 중단</p>
             </div>
           </article>
         </div>
@@ -172,31 +289,36 @@
           <a href="#guide-visit" data-route-choice="visit"><svg class="ui-icon" aria-hidden="true"><use href="#icon-hospital"/></svg><span data-ja="対面診療">방문진료</span></a>
         </nav>
         <section class="guide-panel" id="guide-online" data-care-route="online" aria-labelledby="guide-online-title">
-          <h3 id="guide-online-title" data-ja="オンライン診療の流れ">웹진료 절차</h3>
+          <h3 id="guide-online-title" data-ja="オンライン診療・配送受取">웹진료 · 배송 수령</h3>
           <ul class="route-diagram" role="list">
             <li>
               <span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-phone"/></svg></span>
-              <div><h4 data-ja="診療日時の確認">진료 일정 확인</h4><p data-ja="対応可否、診療方法、希望日時を確認">웹진료 가능 여부와 희망 일정 확인</p></div>
+              <div><h4 data-ja="スマホで予約">휴대폰으로 예약</h4><p data-ja="オンライン診療と希望日時を選択">웹진료와 희망 날짜·시간 선택</p></div>
             </li>
             <li>
               <span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-video"/></svg></span>
               <div><h4 data-ja="オンライン診療">웹진료</h4><p data-ja="案内されたリンクから医師の診察">안내받은 링크에서 의사와 화상 진료</p></div>
             </li>
             <li>
+              <span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-card"/></svg></span>
+              <div><h4 data-ja="支払い案内">결제 안내</h4><p data-ja="処方が決まったら支払い案内を確認">처방이 결정되면 결제 안내 확인</p></div>
+            </li>
+            <li>
               <span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-box"/></svg></span>
-              <div><h4 data-ja="受取方法の確認">수령 방법 확인</h4><p data-ja="配送の可否、受取先、保管条件を確認">배송 가능 여부, 수령처, 보관 조건 확인</p></div>
+              <div><h4 data-ja="配送受取">배송 수령</h4><p data-ja="ホテルまたはヤマト運輸の営業所で受取">호텔 또는 야마토 영업소에서 수령</p></div>
             </li>
           </ul>
           <div class="guide-shortcuts">
+            <a class="primary-link" href="#booking" data-booking-route="online" data-ja="予約する">예약하기</a>
             <a class="detail-link" href="#pickup" data-ja="受取方法を見る">수령 방법 보기</a>
           </div>
         </section>
         <section class="guide-panel" id="guide-visit" data-care-route="visit" hidden aria-labelledby="guide-visit-title">
-          <h3 id="guide-visit-title" data-ja="対面診療の流れ">방문진료 절차</h3>
+          <h3 id="guide-visit-title" data-ja="対面診療・現地受取">방문 진료 · 현장 수령</h3>
           <ul class="route-diagram" role="list">
             <li>
               <span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-phone"/></svg></span>
-              <div><h4 data-ja="来院日時の確認">방문 일정 확인</h4><p data-ja="診療先の所在地と希望日時を確認">의료기관 위치와 방문 날짜·시간 확인</p></div>
+              <div><h4 data-ja="来院日時を選択">방문 일정 선택</h4><p data-ja="希望の来院日時を選択">방문 날짜와 시간 선택</p></div>
             </li>
             <li>
               <span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-hospital"/></svg></span>
@@ -204,9 +326,13 @@
             </li>
             <li>
               <span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-box"/></svg></span>
-              <div><h4 data-ja="現地受取">현장 수령</h4><p data-ja="診療先の案内で受け取れる場所を確認">진료 안내에 따라 수령할 수 있는 장소 확인</p></div>
+              <div><h4 data-ja="現地受取">현장 수령</h4><p data-ja="再開後は医療機関で受取">이용 재개 시 의료기관에서 수령</p></div>
             </li>
           </ul>
+          <p class="route-note" data-ja="現地受取は現在休止中です。">의료기관 현장 수령은 현재 중단 중입니다.</p>
+          <div class="guide-shortcuts">
+            <a class="primary-link" href="#booking" data-booking-route="visit" data-ja="予約する">예약하기</a>
+          </div>
         </section>
       </div>
     </section>
@@ -216,7 +342,7 @@
         <h2 id="cautions-title" data-ja="ご利用時の注意事項">이용 시 유의사항</h2>
         <div class="caution-grid">
           <article><span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-receipt"/></svg></span><h3 data-ja="診察前">진료 전</h3><p data-ja="服用中の薬、アレルギー、持病や妊娠・授乳について、診察時に医師に伝えてください。">복용 중인 약, 알레르기, 기저질환과 임신·수유 여부를 진료 때 의료진에게 알리세요.</p></article>
-          <article><span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-thermometer"/></svg></span><h3 data-ja="受取と保管">수령과 보관</h3><p data-ja="薬の保管方法を医療機関に確認してください。梱包の破損や温度管理が気になるときも医療機関にご相談ください。">약의 보관 방법을 의료기관에 확인하세요. 포장 파손이나 온도 관리가 의심될 때도 의료기관에 문의하세요.</p></article>
+          <article><span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-thermometer"/></svg></span><h3 data-ja="受取と保管">수령과 보관</h3><p data-ja="受取先が冷蔵保管に対応しているか確認してください。梱包の破損や温度管理が心配な場合は、使用前に医療機関へ相談してください。">받는 곳에서 냉장 보관이 가능한지 확인하세요. 포장이 파손됐거나 온도 관리가 의심되면 사용 전에 의료기관에 문의하세요.</p></article>
           <article><span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-alert"/></svg></span><h3 data-ja="気になる症状があるとき">이상 증상이 있을 때</h3><p data-ja="気になる症状があれば医療機関に相談し、急を要する症状があれば速やかに受診してください。">이상 증상이 있으면 의료기관에 문의하고, 급한 증상이 있으면 신속히 진료받으세요.</p></article>
         </div>
         <details class="travel-details" id="guide-return">
@@ -227,30 +353,143 @@
       </div>
     </section>
 
+    <section class="booking" id="booking" aria-labelledby="booking-title">
+      <div class="frame section-space booking-inner">
+        <div>
+          <h2 id="booking-title" data-ja="診療予約">진료 예약</h2>
+          <p class="booking-intro" data-ja="診療方法と希望日時を選択してください。">진료 방식과 희망 일정을 선택하세요.</p>
+          <p class="booking-status"><svg class="ui-icon" aria-hidden="true"><use href="#icon-chat"/></svg><span data-ja="LINEでの予約受付は準備中です。">LINE 예약 접수는 준비 중입니다.</span></p>
+        </div>
+        <div class="booking-panel">
+          <form class="booking-form" id="booking-form">
+            <div class="booking-field">
+              <label for="booking-mode" data-ja="診療方法">진료 방식</label>
+              <select id="booking-mode">
+                <option value="online" data-ja="オンライン診療">웹진료</option>
+                <option value="visit" data-ja="対面診療">방문진료</option>
+              </select>
+            </div>
+            <div class="booking-fields">
+              <div class="booking-field">
+                <label for="booking-date" data-ja="診療日">진료 날짜</label>
+                <input id="booking-date" type="date" required>
+              </div>
+              <div class="booking-field">
+                <label for="booking-time"><span data-ja="診療時刻 ">진료 시간 </span><span data-ja="日本時間">일본 시간</span></label>
+                <select id="booking-time">
+                  <option value="10:00">10:00</option>
+                  <option value="13:00">13:00</option>
+                  <option value="15:00">15:00</option>
+                  <option value="17:00">17:00</option>
+                </select>
+              </div>
+            </div>
+            <div class="booking-field">
+              <label for="booking-pickup" data-ja="希望する受取方法">희망 수령 방법</label>
+              <select id="booking-pickup">
+                <option value="" data-ja="診察後に決める">진료 후 결정</option>
+                <option value="hotel" data-booking-mode="online" data-ja="ホテル配送">호텔 배송</option>
+                <option value="office" data-booking-mode="online" data-ja="ヤマト運輸の営業所">야마토 영업소</option>
+                <option value="airport" data-booking-mode="online" data-ja="関西空港の営業所">간사이공항 영업소</option>
+                <option value="onsite" data-booking-mode="visit" data-unavailable data-ja="現地受取（休止中）" hidden disabled>현장 수령 (중단)</option>
+              </select>
+            </div>
+            <button class="primary-link" id="booking-submit" type="submit" disabled data-ja="予約内容を確認">예약 내용 확인</button>
+          </form>
+          <div class="booking-result" id="booking-result" hidden>
+            <div class="booking-result-heading">
+              <span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-receipt"/></svg></span>
+              <h3 id="booking-result-title" tabindex="-1" data-ja="予約内容の確認">예약 내용 확인</h3>
+            </div>
+            <dl class="booking-summary">
+              <div><dt data-ja="診療方法">진료 방식</dt><dd id="booking-result-mode"></dd></div>
+              <div><dt data-ja="診療日時">진료 일정</dt><dd id="booking-result-datetime"></dd></div>
+              <div><dt data-ja="希望する受取方法">희망 수령 방법</dt><dd id="booking-result-pickup"></dd></div>
+            </dl>
+            <p class="booking-summary-note" data-ja="この内容は画面上で確認できます。LINEでの受付は準備中です。">선택한 내용은 화면에서만 확인할 수 있습니다. LINE 접수는 준비 중입니다.</p>
+            <button class="secondary-button" id="booking-again" type="button" data-ja="内容を変更">다시 선택</button>
+          </div>
+          <noscript><p data-ja="予約内容を選択するには、JavaScriptを有効にしてください。">예약 내용을 선택하려면 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
+        </div>
+      </div>
+    </section>
+
     <section class="faq" id="faq" aria-labelledby="faq-title">
       <div class="frame section-space faq-inner">
         <h2 id="faq-title" data-ja="よくある質問">자주 묻는 질문</h2>
         <div class="faq-list">
-          <details>
-            <summary data-ja="オンライン診療を受けられるか、どう確認しますか？">웹진료가 가능한지 어떻게 확인하나요?</summary>
-            <p data-ja="受診先に、オンライン診療の有無、対応言語、接続方法、本人確認書類をご確認ください。">진료받으려는 의료기관에 웹진료 제공 여부, 지원 언어, 접속 방법과 본인 확인에 필요한 준비물을 확인하세요.</p>
+          <div class="faq-search">
+            <div><label for="faq-search" data-ja="質問を検索">질문 검색</label><input type="search" id="faq-search" placeholder="예: 요금, 보관" data-ja-placeholder="例：料金、保管"></div>
+            <div><label for="faq-category" data-ja="項目">항목</label><select id="faq-category">
+              <option value="all" data-ja="すべて">전체</option>
+              <option value="booking" data-ja="予約・診療">예약·진료</option>
+              <option value="cost" data-ja="料金">요금</option>
+              <option value="pickup" data-ja="受け取り・帰国">수령·귀국</option>
+            </select></div>
+          </div>
+          <p class="faq-no-results" id="faq-no-results" hidden data-ja="該当する質問がありません。">일치하는 질문이 없습니다.</p>
+          <details data-topic="booking">
+            <summary data-ja="実際の予約には個人情報が必要ですか？">실제 예약 때 개인정보가 필요한가요?</summary>
+            <p data-ja="実際の予約では、氏名や連絡先など、日程調整と本人確認に必要な情報を求められます。このページで日時や受取方法を選択する際は、個人情報の入力は不要です。問診と本人確認は、正式な受付窓口で医療機関の案内に従ってください。">실제 예약에는 이름과 연락 방법처럼 일정 조율과 본인 확인에 필요한 정보가 필요합니다. 이 페이지에서 일정과 수령 방법을 선택할 때는 개인정보 입력이 필요하지 않습니다. 문진과 본인 확인은 정식 접수 채널에서 의료기관 안내에 따라 진행하세요.</p>
           </details>
-          <details>
-            <summary data-ja="診療前に何を準備しますか？">진료 전에는 무엇을 준비하나요?</summary>
-            <p data-ja="本人確認に必要な書類、服用中の薬やアレルギーの情報を準備してください。必要書類は受診先の案内でご確認ください。">본인 확인에 필요한 서류와 복용 중인 약, 알레르기 정보를 준비하세요. 필요한 서류는 의료기관의 안내를 확인하세요.</p>
+          <details data-topic="booking">
+            <summary data-ja="オンライン診療にはどうやって参加しますか？">웹진료는 어떻게 접속하나요?</summary>
+            <p data-ja="予約確定後に案内されたビデオ通話用リンクを予約時刻に開きます。診療前にカメラとマイクの動作をご確認ください。">예약이 확정되면 안내받은 화상 링크를 예약 시간에 여세요. 진료 전에 카메라와 마이크가 작동하는지 확인하세요.</p>
           </details>
-          <details>
-            <summary data-ja="診療を受けると処方が確定しますか？">진료를 받으면 처방이 확정되나요?</summary>
-            <p data-ja="処方の可否と内容は、診察後に医師が判断します。">처방 여부와 내용은 의사가 진료 후 판단합니다.</p>
+          <details data-topic="booking">
+            <summary data-ja="診療前に何を用意すればいいですか？">진료 전에 무엇을 준비하나요?</summary>
+            <p data-ja="本人確認に必要な書類、服用中の薬やアレルギーの情報をご用意ください。必要書類は正式な予約案内をご確認ください。">본인 확인에 필요한 서류와 복용 중인 약, 알레르기 정보를 준비하세요. 필요한 서류는 정식 예약 안내에서 확인하세요.</p>
           </details>
-          <details>
-            <summary data-ja="診療後はどこで受け取れますか？">진료 후에는 어디에서 받을 수 있나요?</summary>
-            <p data-ja="受取方法は医療機関の案内によって異なります。配送や現地受取の可否と受取先をご確認ください。">수령 방법은 의료기관 안내에 따라 달라집니다. 배송이나 현장 수령을 지원하는지, 어디에서 받을 수 있는지 확인하세요.</p>
+          <details data-topic="booking">
+            <summary data-ja="選んだ用量で処方が確定しますか？">선택한 용량으로 처방이 확정되나요?</summary>
+            <p data-ja="処方の可否と用量は診察後に医師が判断します。料金シミュレーションの選択は試算に使います。">처방 여부와 용량은 의사가 진료 후 결정합니다. 계산기의 선택값은 예상 요금 계산에 쓰입니다.</p>
           </details>
-          <details>
-            <summary data-ja="韓国へ持ち帰る前に何を確認しますか？">한국으로 가져오기 전에 무엇을 확인하나요?</summary>
-            <p data-ja="移動中の保管方法は医療機関に、機内持ち込みと韓国入国時の書類は航空会社と税関の最新案内でご確認ください。">이동 중 보관 방법은 의료기관에 확인하고, 기내 휴대와 한국 반입에 필요한 서류는 항공사와 세관의 최신 안내를 확인하세요.</p>
+          <details data-topic="booking">
+            <summary data-ja="予約の変更やキャンセルはどうすればいいですか？">예약 변경이나 취소는 어떻게 하나요?</summary>
+            <p data-ja="実際の予約が確定したら、予約案内に記載された連絡先と変更・キャンセルの条件をご確認ください。">실제 예약이 확정되면 예약 안내에 표시된 연락처와 변경·취소 조건을 확인하세요.</p>
           </details>
+          <details data-topic="cost">
+            <summary data-ja="複数の用量を選ぶと料金はどう計算されますか？">여러 용량을 선택하면 요금은 어떻게 계산되나요?</summary>
+            <p data-ja="各用量の数量を合計し、適用する月額単価の区分を表示します。数量は月数で数えます。">계산기는 각 용량의 수량을 합해 적용할 월 단가 구간을 표시합니다. 수량은 개월분 기준입니다.</p>
+          </details>
+          <details data-topic="cost">
+            <summary data-ja="料金はいつ支払いますか？">요금은 언제 결제하나요?</summary>
+            <p data-ja="処方が決まった後の支払い案内で、実際の金額と支払い方法をご確認ください。">처방이 결정된 뒤 받은 결제 안내에서 실제 금액과 결제 방법을 확인하세요.</p>
+          </details>
+          <details data-topic="pickup">
+            <summary data-ja="受取日はどのように決めればいいですか？">수령일은 어떻게 잡는 게 좋나요?</summary>
+            <p data-ja="滞在中に受け取れるよう、診療から配送までの時間を考慮してください。到着予定日がチェックアウト日や出国日より前か確認しましょう。">여행 중 수령할 수 있도록 진료와 배송 시간을 함께 고려하세요. 배송 예상일이 숙소 체크아웃이나 출국일보다 앞서는지 확인하세요.</p>
+          </details>
+          <details data-topic="pickup">
+            <summary data-ja="ヤマト運輸の営業所での受取には何が必要ですか？">야마토 영업소에서 무엇이 필요한가요?</summary>
+            <p data-ja="パスポートと送り状番号をご用意ください。営業時間と冷蔵便の受取可否も確認してください。">여권과 운송장 번호를 준비하세요. 영업시간과 냉장 택배 수령 가능 여부도 확인하세요.</p>
+          </details>
+          <details data-topic="pickup">
+            <summary data-ja="関西空港で受け取れますか？">간사이공항에서 받을 수 있나요?</summary>
+            <p data-ja="関西空港のヤマト運輸営業所での受取方法があります。営業所と営業時間を確認し、受取手数料は現地でお支払いください。">간사이공항의 야마토 영업소 수령 옵션이 있습니다. 이용할 영업소와 운영시간을 확인하고 현장 수수료는 해당 영업소에서 납부하세요.</p>
+          </details>
+          <details data-topic="cost">
+            <summary data-ja="表の金額が実際の支払額ですか？">표에 있는 금액이 실제 결제 금액인가요?</summary>
+            <p data-ja="表は月額の参考料金です。実際の料金や送料、書類発行料などは診療前にご確認ください。">표는 월 참고 요금입니다. 실제 적용 금액과 배송·서류 등 별도 비용을 진료 전에 확인하세요.</p>
+          </details>
+          <details data-topic="booking">
+            <summary data-ja="韓国語で診療を受けられますか？">한국어로 진료받을 수 있나요?</summary>
+            <p data-ja="対応言語や通訳の方法は医療機関によって異なります。診療前にご確認ください。">지원 언어와 통역 방식은 의료기관에 따라 다릅니다. 진료 전에 가능 여부를 확인하세요.</p>
+          </details>
+          <details data-topic="pickup">
+            <summary data-ja="宿泊先が冷蔵便を受け取れない場合はどうすればいいですか？">숙소가 냉장 택배를 받지 못하면 어떻게 하나요?</summary>
+            <p><span data-ja="利用可能な営業所やほかの受取方法をご確認ください。受取先ごとの条件は ">이용 가능한 영업소나 다른 수령 방법이 있는지 확인하세요. 장소별 수령 조건은 </span><a href="#pickup" data-ja="受取方法">수령 방법</a><span data-ja=" で確認できます。">에서 살펴볼 수 있습니다.</span></p>
+          </details>
+          <details data-topic="pickup">
+            <summary data-ja="韓国へ持ち帰る際に何を確認すればいいですか？">한국에 가져갈 때 무엇을 확인하나요?</summary>
+            <p><span data-ja="渡航前に、持込み・申告基準と必要書類を税関と航空会社の最新案内でご確認ください。 ">여행 전에 반입·신고 기준과 필요한 서류를 관세청과 항공사의 최신 안내에서 확인하세요. </span><a href="https://www.airport.kr/ap_ko/918/subview.do" data-ja="仁川空港の税関申告案内（韓国語）">인천공항 세관신고 안내</a></p>
+          </details>
+          <details data-topic="booking">
+            <summary data-ja="LINEで申し込めますか？">LINE으로 접수할 수 있나요?</summary>
+            <p data-ja="LINE受付は準備中です。">LINE 접수는 준비 중입니다.</p>
+          </details>
+          <details data-topic="cost"><summary data-ja="追加費用はどこで確認できますか？">추가 비용은 어디에서 보나요?</summary><p><a href="#extra-title" data-ja="追加費用">별도로 드는 비용</a><span data-ja="で地域別の送料、書類発行料、空港の現地手数料をご確認ください。">에서 지역별 배송비, 진단서 발급비와 공항 현장 수수료를 확인할 수 있습니다.</span></p></details>
+          <details data-topic="pickup"><summary data-ja="現地で直接受け取れますか？">현장에서 직접 받을 수 있나요?</summary><p data-ja="現地受取は現在休止中です。冷蔵便の場合は、対応するホテルや営業所を受取先に選べます。">현장 수령은 현재 중단되어 있습니다. 배송은 냉장 택배를 받을 수 있는 호텔이나 영업소에서 수령할 수 있습니다.</p></details>
         </div>
       </div>
     </section>
@@ -261,5 +500,7 @@
       <img src="assets/flying-japan.svg" alt="FLYING JAPAN" width="139" height="25">
     </div>
   </footer>
+  <div class="mobile-booking"><a class="primary-link" href="#booking" data-ja="予約する">예약하기</a></div>
+  <script id="pricing-config" type="application/json">{"monthly":[{"dose":2.5,"oneMonth":9970,"twoToFiveMonths":8970,"sixMonthsOrMore":7270},{"dose":5,"oneMonth":15970,"twoToFiveMonths":14970,"sixMonthsOrMore":13180},{"dose":7.5,"oneMonth":23970,"twoToFiveMonths":22970,"sixMonthsOrMore":20310},{"dose":10,"oneMonth":29490,"twoToFiveMonths":28490,"sixMonthsOrMore":26370},{"dose":12.5,"oneMonth":34990,"twoToFiveMonths":33990,"sixMonthsOrMore":32990},{"dose":15,"oneMonth":43990,"twoToFiveMonths":42990,"sixMonthsOrMore":40630}],"fees":{"consultation":0,"standardShipping":0,"regionalShipping":1500,"customsCertificate":3300,"airportPickup":660}}</script>
 </body>
 </html>
