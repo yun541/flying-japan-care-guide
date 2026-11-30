@@ -62,3 +62,34 @@ function revealAnchor() {
 
 revealAnchor();
 window.addEventListener('hashchange', revealAnchor);
+
+const shareButton = document.getElementById('share-button');
+const shareCopied = document.getElementById('share-copied');
+const shareManual = document.getElementById('share-manual');
+const shareUrl = document.getElementById('share-url');
+
+shareUrl.value = document.querySelector('link[rel="canonical"]').href;
+shareButton.hidden = false;
+
+shareButton.addEventListener('click', async () => {
+  shareCopied.hidden = true;
+  shareManual.hidden = true;
+
+  if (typeof navigator.share === 'function') {
+    try {
+      await navigator.share({ title: document.title, url: shareUrl.value });
+      return;
+    } catch (error) {
+      if (error.name === 'AbortError') return;
+    }
+  }
+
+  try {
+    await navigator.clipboard.writeText(shareUrl.value);
+    shareCopied.hidden = false;
+  } catch {
+    shareManual.hidden = false;
+    shareUrl.focus();
+    shareUrl.select();
+  }
+});
