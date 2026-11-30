@@ -119,7 +119,7 @@ function updatePickupOptions() {
   for (const option of bookingPickup.options) {
     const available = !option.dataset.bookingMode || option.dataset.bookingMode === bookingMode.value;
     option.hidden = !available;
-    option.disabled = !available || option.hasAttribute('data-unavailable');
+    option.disabled = !available;
   }
   if (bookingPickup.selectedOptions[0]?.disabled) bookingPickup.selectedIndex = 0;
 }

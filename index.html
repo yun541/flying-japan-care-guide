@@ -12,8 +12,8 @@
   <meta property="og:description" content="일본 마운자로 진료, 예상 요금, 수령 조건과 예약을 한 페이지에서 확인하세요." data-ja-content="日本でのマンジャロの診療、参考料金、受取条件と予約の流れをまとめています。">
   <title data-ja="FLYING JAPAN | 日本でのマンジャロ処方ガイド">FLYING JAPAN | 일본 마운자로 처방 안내</title>
   <link rel="icon" href="assets/flying-symbol.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="booking.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=1addcf046262">
+  <script src="booking.js?v=1addcf046262" defer></script>
 </head>
 <body id="top">
   <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -240,7 +240,7 @@
               </li>
               <li class="flow-card">
                 <img src="assets/step-receive.webp" alt="" loading="lazy" decoding="async">
-                <div><h3 data-ja="現地受取">현장 수령</h3><p data-ja="現地受取は現在休止中です。">현장 수령은 현재 중단되어 있습니다.</p></div>
+                <div><h3 data-ja="現地受取">현장 수령</h3><p data-ja="医療機関に現地受取の可否をご確認ください。">의료기관에 현장 수령 가능 여부를 확인하세요.</p></div>
               </li>
           </ul>
           <div class="guide-shortcuts">
@@ -274,7 +274,6 @@
             <div>
               <h3 data-ja="医療機関で受け取る">의료기관에서 받기</h3>
               <p data-ja="対面診療後、医療機関で直接受け取る方法です。">방문 진료 후 의료기관에서 직접 받는 방식입니다.</p>
-              <p class="pickup-paused" data-ja="現在休止中">현재 중단</p>
             </div>
           </article>
         </div>
@@ -326,10 +325,9 @@
             </li>
             <li>
               <span class="icon-tile"><svg class="ui-icon" aria-hidden="true"><use href="#icon-box"/></svg></span>
-              <div><h4 data-ja="現地受取">현장 수령</h4><p data-ja="再開後は医療機関で受取">이용 재개 시 의료기관에서 수령</p></div>
+              <div><h4 data-ja="現地受取">현장 수령</h4><p data-ja="医療機関での受取可否を確認">의료기관에서 직접 받을 수 있는지 확인</p></div>
             </li>
           </ul>
-          <p class="route-note" data-ja="現地受取は現在休止中です。">의료기관 현장 수령은 현재 중단 중입니다.</p>
           <div class="guide-shortcuts">
             <a class="primary-link" href="#booking" data-booking-route="visit" data-ja="予約する">예약하기</a>
           </div>
@@ -391,7 +389,6 @@
                 <option value="hotel" data-booking-mode="online" data-ja="ホテル配送">호텔 배송</option>
                 <option value="office" data-booking-mode="online" data-ja="ヤマト運輸の営業所">야마토 영업소</option>
                 <option value="airport" data-booking-mode="online" data-ja="関西空港の営業所">간사이공항 영업소</option>
-                <option value="onsite" data-booking-mode="visit" data-unavailable data-ja="現地受取（休止中）" hidden disabled>현장 수령 (중단)</option>
               </select>
             </div>
             <button class="primary-link" id="booking-submit" type="submit" disabled data-ja="予約内容を確認">예약 내용 확인</button>
@@ -489,7 +486,7 @@
             <p data-ja="LINE受付は準備中です。">LINE 접수는 준비 중입니다.</p>
           </details>
           <details data-topic="cost"><summary data-ja="追加費用はどこで確認できますか？">추가 비용은 어디에서 보나요?</summary><p><a href="#extra-title" data-ja="追加費用">별도로 드는 비용</a><span data-ja="で地域別の送料、書類発行料、空港の現地手数料をご確認ください。">에서 지역별 배송비, 진단서 발급비와 공항 현장 수수료를 확인할 수 있습니다.</span></p></details>
-          <details data-topic="pickup"><summary data-ja="現地で直接受け取れますか？">현장에서 직접 받을 수 있나요?</summary><p data-ja="現地受取は現在休止中です。冷蔵便の場合は、対応するホテルや営業所を受取先に選べます。">현장 수령은 현재 중단되어 있습니다. 배송은 냉장 택배를 받을 수 있는 호텔이나 영업소에서 수령할 수 있습니다.</p></details>
+          <details data-topic="pickup"><summary data-ja="現地で直接受け取れますか？">현장에서 직접 받을 수 있나요?</summary><p data-ja="現地受取の可否は、診療を受ける医療機関にご確認ください。冷蔵配送を利用する場合は、対応するホテルや営業所で受け取れます。">현장 수령 가능 여부는 진료받는 의료기관에 확인하세요. 냉장 배송을 이용할 경우 대응하는 호텔이나 영업소에서 받을 수 있습니다.</p></details>
         </div>
       </div>
     </section>
