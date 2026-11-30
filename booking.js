@@ -26,13 +26,9 @@ const translatedAttributes = { label: 'aria-label', alt: 'alt', placeholder: 'pl
 const labels = {
   ko: {
     time: '일본 시간', amount: '참고 합계', copied: '견적을 복사했습니다.', selectCopy: '합계를 선택했습니다. 복사 단축키를 사용하세요.',
-    tiers: { oneMonth: '1개월 단가', twoToFiveMonths: '2–5개월 단가', sixMonthsOrMore: '6개월 이상 단가' },
-    tier: (quantity, unit) => `합계 ${quantity}개월분 · ${unit} 적용`,
   },
   ja: {
     time: '日本時間', amount: '参考合計', copied: '試算金額をコピーしました。', selectCopy: '合計を選択しました。コピーのショートカットを使用してください。',
-    tiers: { oneMonth: '1か月の単価', twoToFiveMonths: '2〜5か月の単価', sixMonthsOrMore: '6か月以上の単価' },
-    tier: (quantity, unit) => `合計${quantity}か月分・${unit}を適用`,
   },
 };
 let language = 'ko';
@@ -77,12 +73,11 @@ function updateEstimate() {
     quantity: row.querySelector('.estimate-quantity'),
   }));
   const totalMonths = items.reduce((total, item) => total + Number(item.quantity.value), 0);
-  const tier = totalMonths >= 6 ? 'sixMonthsOrMore' : totalMonths >= 2 ? 'twoToFiveMonths' : 'oneMonth';
   let base = 0;
 
   for (const { row, dose, quantity } of items) {
     const amount = Number(quantity.value);
-    const subtotal = monthly.find(item => item.dose === dose)[tier] * amount;
+    const subtotal = monthly.find(item => item.dose === dose).oneMonth * amount;
     base += subtotal;
     row.querySelector('.estimate-line-price').textContent = yen(subtotal);
     row.querySelector('.estimate-remove').hidden = items.length === 1;
@@ -92,9 +87,7 @@ function updateEstimate() {
 
   const shipping = estimateRegion.checked ? fees.regionalShipping : fees.standardShipping;
   const documentFee = estimateCertificate.checked ? fees.customsCertificate : 0;
-  const copy = labels[language];
   estimateAdd.disabled = totalMonths >= maxMonths;
-  document.getElementById('estimate-tier').textContent = copy.tier(totalMonths, copy.tiers[tier]);
   document.getElementById('estimate-shipping-row').hidden = shipping === 0;
   document.getElementById('estimate-shipping').textContent = yen(shipping);
   document.getElementById('estimate-document-row').hidden = documentFee === 0;

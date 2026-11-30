@@ -12,8 +12,8 @@
   <meta property="og:description" content="일본 마운자로 진료, 예상 요금, 수령 조건과 예약을 한 페이지에서 확인하세요." data-ja-content="日本でのマンジャロの診療、参考料金、受取条件と予約の流れをまとめています。">
   <title data-ja="FLYING JAPAN | 日本でのマンジャロ処方ガイド">FLYING JAPAN | 일본 마운자로 처방 안내</title>
   <link rel="icon" href="assets/flying-symbol.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=1addcf046262">
-  <script src="booking.js?v=1addcf046262" defer></script>
+  <link rel="stylesheet" href="styles.css?v=ae14b560afe9">
+  <script src="booking.js?v=ae14b560afe9" defer></script>
 </head>
 <body id="top">
   <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -81,56 +81,41 @@
     <section class="pricing" id="pricing" aria-labelledby="pricing-title">
       <div class="frame section-space">
         <div class="table-heading">
-          <h2 id="pricing-title" data-ja="用量・期間別の月額参考料金">용량·기간별 월 참고 요금</h2>
-          <p id="pricing-unit" data-ja="円・税込・1か月分の料金">엔 · 세금 포함 · 1개월분 기준</p>
+          <h2 id="pricing-title" data-ja="用量別の参考料金">용량별 참고 요금</h2>
+          <p id="pricing-unit" data-ja="日本円（JPY）">일본 엔(JPY)</p>
         </div>
         <div class="table-scroll" tabindex="0" role="region" aria-labelledby="pricing-title">
           <table class="data-table monthly-table" aria-labelledby="pricing-title" aria-describedby="pricing-unit">
-            <colgroup><col class="dose-column"><col span="3"></colgroup>
             <thead>
               <tr>
                 <th scope="col" data-ja="用量">용량</th>
-                <th class="amount" scope="col" data-ja="1か月">1개월</th>
-                <th class="amount" scope="col" data-ja="2〜5か月">2–5개월</th>
-                <th class="amount" scope="col" data-ja="6か月以上">6개월 이상</th>
+                <th class="amount" scope="col" data-ja="1か月分">1개월분</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <th scope="row">2.5 mg</th>
-                <td class="amount">¥9,970</td>
-                <td class="amount">¥8,970</td>
-                <td class="amount">¥7,270</td>
+                <td class="amount">¥10,800</td>
               </tr>
               <tr>
                 <th scope="row">5 mg</th>
-                <td class="amount">¥15,970</td>
-                <td class="amount">¥14,970</td>
-                <td class="amount">¥13,180</td>
+                <td class="amount">¥18,000</td>
               </tr>
               <tr>
                 <th scope="row">7.5 mg</th>
-                <td class="amount">¥23,970</td>
-                <td class="amount">¥22,970</td>
-                <td class="amount">¥20,310</td>
+                <td class="amount">¥25,000</td>
               </tr>
               <tr>
                 <th scope="row">10 mg</th>
-                <td class="amount">¥29,490</td>
-                <td class="amount">¥28,490</td>
-                <td class="amount">¥26,370</td>
+                <td class="amount">¥36,000</td>
               </tr>
               <tr>
                 <th scope="row">12.5 mg</th>
-                <td class="amount">¥34,990</td>
-                <td class="amount">¥33,990</td>
-                <td class="amount">¥32,990</td>
+                <td class="amount">¥50,000</td>
               </tr>
               <tr>
                 <th scope="row">15 mg</th>
-                <td class="amount">¥43,990</td>
-                <td class="amount">¥42,990</td>
-                <td class="amount">¥40,630</td>
+                <td class="amount">¥60,000</td>
               </tr>
             </tbody>
           </table>
@@ -144,7 +129,7 @@
             </div>
             <div class="estimate-total">
               <dl>
-                <div class="estimate-grand"><dt data-ja="参考合計（税込）">참고 합계 (세금 포함)</dt><dd id="estimate-grand" aria-live="polite">—</dd></div>
+                <div class="estimate-grand"><dt data-ja="参考合計">참고 합계</dt><dd id="estimate-grand" aria-live="polite">—</dd></div>
                 <div id="estimate-shipping-row" hidden><dt data-ja="追加送料">배송 추가비</dt><dd id="estimate-shipping">—</dd></div>
                 <div id="estimate-document-row" hidden><dt data-ja="診断書">진단서</dt><dd id="estimate-document">—</dd></div>
               </dl>
@@ -195,8 +180,7 @@
           </dl>
           <div class="estimate-help">
             <h4 data-ja="計算方法">계산 기준</h4>
-            <p id="estimate-tier" class="estimate-note"></p>
-            <p class="estimate-note" data-ja="数量1は1か月分です。合計の月数で単価が決まり、最大12か月分まで試算できます。料金は参考額です。">수량 1은 1개월분입니다. 합계 개월 수로 단가가 정해지고 최대 12개월분까지 계산할 수 있습니다. 표시 금액은 참고용입니다.</p>
+            <p class="estimate-note" data-ja="各用量の1か月分の料金に選んだ月数を掛けて計算します。合計12か月分まで試算できます。表示金額は参考です。">용량별 1개월 요금에 선택한 개월 수를 곱합니다. 합계 12개월분까지 계산할 수 있으며, 표시 금액은 참고용입니다.</p>
           </div>
         </details>
       </div>
@@ -447,7 +431,7 @@
           </details>
           <details data-topic="cost">
             <summary data-ja="複数の用量を選ぶと料金はどう計算されますか？">여러 용량을 선택하면 요금은 어떻게 계산되나요?</summary>
-            <p data-ja="各用量の数量を合計し、適用する月額単価の区分を表示します。数量は月数で数えます。">계산기는 각 용량의 수량을 합해 적용할 월 단가 구간을 표시합니다. 수량은 개월분 기준입니다.</p>
+            <p data-ja="用量ごとに1か月分の料金と選んだ月数を掛け、各金額を合計します。">용량마다 1개월 요금에 선택한 개월 수를 곱한 뒤 각 금액을 더합니다.</p>
           </details>
           <details data-topic="cost">
             <summary data-ja="料金はいつ支払いますか？">요금은 언제 결제하나요?</summary>
@@ -498,6 +482,6 @@
     </div>
   </footer>
   <div class="mobile-booking"><a class="primary-link" href="#booking" data-ja="予約する">예약하기</a></div>
-  <script id="pricing-config" type="application/json">{"monthly":[{"dose":2.5,"oneMonth":9970,"twoToFiveMonths":8970,"sixMonthsOrMore":7270},{"dose":5,"oneMonth":15970,"twoToFiveMonths":14970,"sixMonthsOrMore":13180},{"dose":7.5,"oneMonth":23970,"twoToFiveMonths":22970,"sixMonthsOrMore":20310},{"dose":10,"oneMonth":29490,"twoToFiveMonths":28490,"sixMonthsOrMore":26370},{"dose":12.5,"oneMonth":34990,"twoToFiveMonths":33990,"sixMonthsOrMore":32990},{"dose":15,"oneMonth":43990,"twoToFiveMonths":42990,"sixMonthsOrMore":40630}],"fees":{"consultation":0,"standardShipping":0,"regionalShipping":1500,"customsCertificate":3300,"airportPickup":660}}</script>
+  <script id="pricing-config" type="application/json">{"monthly":[{"dose":2.5,"oneMonth":10800},{"dose":5,"oneMonth":18000},{"dose":7.5,"oneMonth":25000},{"dose":10,"oneMonth":36000},{"dose":12.5,"oneMonth":50000},{"dose":15,"oneMonth":60000}],"fees":{"consultation":0,"standardShipping":0,"regionalShipping":1500,"customsCertificate":3300,"airportPickup":660}}</script>
 </body>
 </html>
